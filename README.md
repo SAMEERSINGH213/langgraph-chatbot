@@ -85,6 +85,4 @@ simple_chatbot/
 - *(After uploading a PDF)* `"Summarize the key points from the uploaded PDF."`
 - `"Buy 5 shares of AAPL"` *(triggers Approve / Reject HITL buttons; mock only)*
 
-## Credit
 
-Built while learning from CampusX's LangGraph playlist; reference: https://github.com/campusx-official/chatbot-in-langgraph
